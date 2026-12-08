@@ -54,4 +54,5 @@ with what it stands for and, where it matters, how this project uses it.
 | YAML | YAML Ain't Markup Language | The master changelog, changeset `002` and `application.yml`. |
 
 Names that look like acronyms but are not: **H2** (the H2 Database Engine), **JaCoCo** (Java Code Coverage
-library), **Marp** (Markdown Presentation Ecosystem tool name), **OpenAPI** (specification name).
+library), **Marp** (Markdown Presentation Ecosystem tool name), **OpenAPI** (specification name),
+**DATABASECHANGELOG** (Liquibase's history table name).
