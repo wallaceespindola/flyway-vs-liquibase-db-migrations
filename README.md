@@ -8,7 +8,7 @@
 [![Flyway 12.4.0](https://img.shields.io/badge/Flyway-12.4.0-CC0000.svg)](https://documentation.red-gate.com/flyway)
 [![Liquibase 5.0.4](https://img.shields.io/badge/Liquibase-5.0.4-2962FF.svg)](https://docs.liquibase.com/)
 [![H2 2.4.240](https://img.shields.io/badge/H2-2.4.240-0000BB.svg)](https://www.h2database.com/)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 > Both engine versions come from the Spring Boot 4.1.2 dependency BOM rather than being pinned here,
 > so neither tool gets an unfair version advantage in the comparison.
@@ -401,4 +401,4 @@ microservices on Kubernetes and OpenShift.
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+MIT License — see [LICENSE](LICENSE).

@@ -6,7 +6,7 @@ with what it stands for and, where it matters, how this project uses it.
 | Acronym | Stands for | In this project |
 | --- | --- | --- |
 | AI | Artificial Intelligence | Mentioned only in article-platform rules (disclosure settings). |
-| ALv2 | Apache License, version 2.0 | The license Liquibase Community's FSL converts to after two years (`FSL-1.1-ALv2`). This repo itself is Apache 2.0. |
+| ALv2 | Apache License, version 2.0 | The license Liquibase Community's FSL converts to after two years (`FSL-1.1-ALv2`). This repo itself is MIT. |
 | API | Application Programming Interface | The REST endpoints under `/api/v1`, and each engine's embedded Java API (Flyway's `info()`). |
 | BOM | Bill of Materials | The Spring Boot dependency BOM that picks the Flyway, Liquibase and H2 versions; they are deliberately not pinned. |
 | C4 | Context, Containers, Components, Code | The architecture-diagram model the component diagram follows. |
